@@ -1,0 +1,64 @@
+.ai-price-tooltip {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  z-index: 9999;
+  max-width: 400px; /* increase width */
+  min-width: 300px;
+  word-wrap: break-word;
+}
+
+.tooltip-header {
+  font-weight: bold;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.tooltip-body {
+  font-size: 14px;
+}
+
+.price-row {
+  margin: 2px 0;
+}
+
+.loading-spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #3498db;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+  margin: 5px auto;
+}
+#openPopup {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #5572ff 0%, #7f9dff 100%);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 12px 24px rgba(85, 114, 255, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

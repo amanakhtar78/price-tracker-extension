@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "AI Price Compare",
+  "version": "1.0",
+  "description": "Compare product prices on Indian e-commerce websites using AI.",
+  "permissions": ["contextMenus", "activeTab", "scripting", "storage"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "128": "assets/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles/tooltip.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["styles/tooltip.css"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "icons": {
+    "128": "assets/icon128.png"
+  }
+}

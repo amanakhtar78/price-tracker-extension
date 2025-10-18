@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AI Price Compare</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="popup-container">
+      <header class="popup-header">
+        <h2>🔍 AI Price Compare</h2>
+        <p class="subtitle">Find the best deal across top Indian stores</p>
+      </header>
+
+      <section class="search-section">
+        <input
+          type="text"
+          id="productInput"
+          placeholder="Search for a product (e.g. OnePlus Nord 5)"
+        />
+        <button id="checkPrice">Check Prices</button>
+      </section>
+
+      <section id="priceResults" class="results empty-state">
+        <p class="empty-message">
+          Select text on a page or search above to begin.
+        </p>
+      </section>
+    </div>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
